@@ -1,6 +1,14 @@
 # Changelog 
 
-[Unreleased changes](https://github.com/rapidez/paynl/compare/5.0.4...5.0.4)
+[Unreleased changes](https://github.com/rapidez/paynl/compare/5.0.5...5.0.5)
+## [5.0.5](https://github.com/rapidez/paynl/releases/tag/5.0.5) - 2026-12-10
+
+### Fixed
+
+- Update payment icons (#45)
+
+
+
 ## [5.0.4](https://github.com/rapidez/paynl/releases/tag/5.0.4) - 2026-11-17
 
 ### Fixed
