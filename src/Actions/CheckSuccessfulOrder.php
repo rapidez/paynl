@@ -32,7 +32,7 @@ class CheckSuccessfulOrder
             ->object();
 
         // Both ids come from the url, so only act when the transaction belongs to the given order.
-        if ((string) data_get($response, 'data.paynlGetTransaction.orderNumber') !== (string) $incrementId) {
+        if ((string) data_get($response, 'data.paynlGetTransaction.orderNumber') !== (string) $request->get('reference')) {
             return false;
         }
 
