@@ -1,6 +1,14 @@
 # Changelog 
 
-[Unreleased changes](https://github.com/rapidez/paynl/compare/5.0.5...5.0.5)
+[Unreleased changes](https://github.com/rapidez/paynl/compare/5.0.6...5.0.6)
+## [5.0.6](https://github.com/rapidez/paynl/releases/tag/5.0.6) - 2026-12-11
+
+### Fixed
+
+- Fixed ordernumber check (85f18af)
+
+
+
 ## [5.0.5](https://github.com/rapidez/paynl/releases/tag/5.0.5) - 2026-12-10
 
 ### Fixed
